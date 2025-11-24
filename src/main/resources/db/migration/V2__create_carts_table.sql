@@ -1,0 +1,7 @@
+CREATE TABLE carts
+(
+    id         VARCHAR(36) NOT NULL,
+    created_at DATE NOT NULL DEFAULT (CURRENT_DATE),
+    CONSTRAINT `PRIMARY` PRIMARY KEY (id)
+);
+
